@@ -2,6 +2,18 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>PhoneFarm Updates</title>
-    <!-- Mỗi bản mới: generate_appcast sẽ tự chèn <item> có enclosure + edSignature vào đây. -->
+    <item>
+      <title>1.0.1</title>
+      <description><![CDATA[<ul><li>Thêm menu Kiểm tra cập nhật (Sparkle).</li></ul>]]></description>
+      <pubDate>土, 20  6月 2026 13:42:35 +0900</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/minhty95/phonefarm-dist/releases/download/v1.0.1/PhoneFarm-1.0.1.zip"
+        sparkle:edSignature="nLAYoS1USzUDnkdb94SSD8r3wa5xVuqqHYfF9LlEJOYiILiKk86Fs39ZlezfDeJEtIOoNcHwp518DWuB7TtwCQ=="
+        length="2152805"
+        type="application/octet-stream" />
+    </item>
   </channel>
 </rss>
